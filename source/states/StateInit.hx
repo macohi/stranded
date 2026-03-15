@@ -1,8 +1,6 @@
-package;
+package states;
 
-import flixel.FlxState;
-
-class PlayState extends FlxState
+class StateInit extends State
 {
 	override public function create()
 	{
